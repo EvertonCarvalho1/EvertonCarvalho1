@@ -1,8 +1,8 @@
 <h1 align="center">Olá, eu sou o Everton Carvalho 👋</h1>
 
 <p align="center">
-  <b>Desenvolvedor Full Stack</b> · Next.js · React Native · Node.js · TypeScript<br>
-  <sub>Sistemas Web/Mobile · APIs · Integrações · Pagamentos</sub>
+  <b>Desenvolvedor Full Stack</b> · Web & Mobile · React · Next.js · React Native · Node.js · TypeScript · PostgreSQL<br>
+  <sub>Sistemas Web/Mobile · APIs REST · Integrações · Pagamentos</sub>
 </p>
 
 <p align="center">
@@ -21,14 +21,14 @@
 
 ## 🚀 Sobre mim
 
-Desenvolvedor Full Stack com experiência na **criação, manutenção e evolução de aplicações web e mobile em produção**.
+Desenvolvedor Full Stack com **mais de 5 anos de experiência** no desenvolvimento, evolução e sustentação de aplicações **Web e Mobile (Android e iOS)** em produção.
 
-Atuo do front-end ao backend: participo da análise de demandas, implementação de funcionalidades, correção de bugs, integração com serviços externos, sustentação de sistemas legados e deploys. Minha força é **transformar necessidade de negócio em solução funcional, estável e prática** — entender o problema, propor alternativas e entregar algo que realmente resolve.
+Atuo de ponta a ponta no frontend, backend e mobile: participo desde o entendimento da demanda com o negócio até a implementação, testes, deploy, análise de logs e sustentação de sistemas legados. Meu foco principal é **transformar necessidades de negócio em soluções funcionais, estáveis e fáceis de manter**, entregando software que realmente resolve o problema de quem usa o sistema.
 
-- 🔭 Trabalho com Next.js, React Native, React, Node.js e TypeScript no dia a dia
-- 💳 Experiência com fluxos de pagamento, autenticação, permissões e APIs REST
-- 🗄️ Backend com regras de negócio, endpoints, validações e PostgreSQL/Prisma
-- 🌱 Sempre aprendendo algo novo e colaborando com times multidisciplinares
+- 🔭 Trabalho no dia a dia com **React, Next.js, React Native, Node.js, TypeScript e PostgreSQL**
+- 💳 Experiência com **fluxos de pagamento, e-commerce, autenticação (JWT), permissões e APIs REST**
+- 🗄️ Backend estruturado com regras de negócio, validações, **PostgreSQL, Prisma e Docker**
+- 📰 Passagem por produtos digitais de grande porte, incluindo o portal **Valor Empresas 360** no Valor Econômico (Editora Globo)
 
 ---
 
@@ -53,7 +53,8 @@ Atuo do front-end ao backend: participo da análise de demandas, implementação
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 
-#### Ferramentas & Infra
+#### Qualidade, Ferramentas & Infra
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=000)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -67,38 +68,34 @@ Atuo do front-end ao backend: participo da análise de demandas, implementação
 
 ## 💼 Experiência
 
-**Desenvolvedor Full Stack** — Conecto Sistemas · *Fev 2022 – Atual*
-- Aplicações mobile Android/iOS com **React Native** e **TypeScript**
-- Aplicações web com **React**, **Next.js**, **Node.js** e **TypeScript**
-- Integração com APIs externas para pagamentos, pedidos, autenticação e comunicação entre sistemas
-- Backend com regras de negócio, endpoints REST, validações e banco de dados
-- Sustentação de aplicações em produção, correção de bugs e acompanhamento de deploys
+**Desenvolvedor Full Stack** | Conecto Sistemas · *Fev 2022 - Atual*
+- Desenvolvimento e manutenção de aplicativos mobile Android e iOS com **React Native** e **TypeScript**
+- Criação e evolução de aplicações web com **React**, **Next.js (App Router)**, **Node.js** e **TypeScript**
+- Backend com **Node.js, PostgreSQL, Prisma e SQL**, incluindo APIs REST, regras de negócio, permissões e autenticação (JWT)
+- Integrações com serviços externos para fluxos de pagamento, pedidos e comunicação entre sistemas
+- Deploys, Docker, testes com Jest, análise de logs e sustentação de aplicações em produção
 
-**React Developer** — Editora Globo / Valor Econômico · *Ago 2021 – Fev 2022*
-- Interfaces web no projeto **Valor Empresas 360** com **React.js**, **TypeScript**, **Redux** e **Styled-components**
-- Criação de componentes reutilizáveis, melhorias de usabilidade e manutenção contínua do produto
+**React Developer** | Editora Globo (Valor Econômico) · *Ago 2021 - Fev 2022*
+- Desenvolvimento e evolução de interfaces web no produto **Valor Empresas 360** com **React.js**, **TypeScript**, **Redux** e **Styled-components**
+- Criação de componentes reutilizáveis, integração com APIs REST, revisão de código e foco em usabilidade e performance
 
 ---
 
 ## 🎓 Formação
 
-- **Pós-graduação em Engenharia de Software** — Estácio
-- **Tecnólogo em Análise e Desenvolvimento de Sistemas** — UNINOVE
-- **Técnico em Redes de Computadores** — FIEB
+- **Pós-graduação em Engenharia de Software** · Estácio
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas** · UNINOVE
+- **Técnico em Redes de Computadores** · FIEB
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Atividade & Linguagens
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EvertonCarvalho1&show_icons=true&count_private=true&hide_border=true&theme=github_dark" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EvertonCarvalho1&layout=compact&hide_border=true&theme=github_dark" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=EvertonCarvalho1&hide_border=true&theme=github-dark" width="495" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=EvertonCarvalho1&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=C9D1D9&dates=8B949E" />
 </p>
 
 ---
 
-<p align="center"><sub>📍 São Paulo, Brasil · Aberto a novas oportunidades</sub></p>
+<p align="center"><sub>📍 São Paulo, Brasil · Aberto a novas oportunidades (Remoto ou Híbrido)</sub></p>
